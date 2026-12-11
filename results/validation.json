@@ -1,0 +1,11 @@
+{
+  "command": ".venv/bin/python -m pytest tests -q",
+  "passed": 134,
+  "failed": 0,
+  "pytest_seconds": 2.6,
+  "exhaustive_graphs": 120,
+  "exhaustive_graph_cardinality_pairs": 718,
+  "pick_property_graphs": 12,
+  "notes": "All cardinalities on each seeded small graph; separate disconnected/zero-cost tests.",
+  "regression_cases": 1
+}

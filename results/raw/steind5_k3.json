@@ -1,0 +1,41 @@
+{
+  "category": "sparse",
+  "graph": "steind5",
+  "filename": "steind5.g",
+  "n": 1000,
+  "m": 1250,
+  "k": 3,
+  "optimum": 3,
+  "graph_sha256": "b46f7caee2309c492350b1f34666fcf3384a90c141d21801fc9a1060c8288ad6",
+  "optimum_source": "data/optima/steind5.g.dat",
+  "optimum_source_sha256": "3b906ef2ab710fb41e623d0df6128055374fab5cb68818898ca76c15a1cda09d",
+  "code_sha256": "1132d8803f8d1a1a516564317221f720da81ca2a5b2c71f47aad236d652e03c9",
+  "status": "ok",
+  "cost": 3,
+  "ratio": 1.0,
+  "seconds": 4.075298374984413,
+  "stats": {
+    "calls": 1,
+    "max_depth": 0,
+    "pd_calls": 54,
+    "tie_edits": 11,
+    "case_I": 1
+  },
+  "vertices": [
+    661,
+    756,
+    979
+  ],
+  "edges": [
+    [
+      661,
+      979,
+      2
+    ],
+    [
+      756,
+      979,
+      1
+    ]
+  ]
+}

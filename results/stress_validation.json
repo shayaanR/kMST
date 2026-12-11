@@ -1,0 +1,15 @@
+{
+  "seed_first": 1000,
+  "seed_last": 1599,
+  "graphs": 600,
+  "cases": 2186,
+  "seconds": 12.481446832884103,
+  "stats": {
+    "calls": 2343,
+    "max_depth": 2,
+    "pd_calls": 40074,
+    "tie_edits": 2497,
+    "case_I": 1801,
+    "case_II": 10
+  }
+}

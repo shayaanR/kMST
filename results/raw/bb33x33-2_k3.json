@@ -1,0 +1,41 @@
+{
+  "category": "grid",
+  "graph": "bb33x33-2",
+  "filename": "bb33x33_2.gg",
+  "n": 1089,
+  "m": 2112,
+  "k": 3,
+  "optimum": 3,
+  "graph_sha256": "694460bc11d6b2fd14014b8fa3ea69db95f486a9d82a2ea3e78c3ed432b3c921",
+  "optimum_source": "data/optima/bb33x33_2.gg.dat",
+  "optimum_source_sha256": "c8addc7ccec61416cee29dfb339f306ddc309695aa4daaa999a793af85ce936f",
+  "code_sha256": "1132d8803f8d1a1a516564317221f720da81ca2a5b2c71f47aad236d652e03c9",
+  "status": "ok",
+  "cost": 3,
+  "ratio": 1.0,
+  "seconds": 4.529040624853224,
+  "stats": {
+    "calls": 2,
+    "max_depth": 1,
+    "pd_calls": 57,
+    "tie_edits": 19,
+    "case_I": 1
+  },
+  "vertices": [
+    695,
+    728,
+    729
+  ],
+  "edges": [
+    [
+      695,
+      728,
+      1
+    ],
+    [
+      728,
+      729,
+      2
+    ]
+  ]
+}

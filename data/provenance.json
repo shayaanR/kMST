@@ -1,0 +1,9 @@
+{
+  "input_repository": "https://github.com/jcj59/kMST",
+  "input_commit": "9b241450d691bd877c3cc6361af6393dc12b5901",
+  "graph_url_base": "https://raw.githubusercontent.com/jcj59/kMST/9b241450d691bd877c3cc6361af6393dc12b5901/BB_benchmarks/",
+  "optima_page": "https://tcs.uni-osnabrueck.de/research/kct",
+  "optima_archive_url": "https://tcs.uni-osnabrueck.de/_media/research/kct/optsol_tar.gz",
+  "optima_archive_sha256": "a3cbd01e7dd0a50ad2b237e83d7e5513a47d0f4a58cef2dbcb0e74b56cb0fe73",
+  "cardinality": "k counts vertices; published K counts edges, so k=K+1."
+}

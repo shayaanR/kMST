@@ -1,0 +1,41 @@
+{
+  "category": "grid",
+  "graph": "bb50x50-1",
+  "filename": "bb50x50_1.gg",
+  "n": 2500,
+  "m": 4900,
+  "k": 3,
+  "optimum": 2,
+  "graph_sha256": "f0e69e2e5e2fb44b2062b392c5c64d7e3baf43c12031a7ab672847ebc1014b6a",
+  "optimum_source": "data/optima/bb50x50_1.gg.dat",
+  "optimum_source_sha256": "607bef5ca7ede0908be2580503ccc73baa837d6fd441b632f2e9210c59b486d8",
+  "code_sha256": "1132d8803f8d1a1a516564317221f720da81ca2a5b2c71f47aad236d652e03c9",
+  "status": "ok",
+  "cost": 2,
+  "ratio": 1.0,
+  "seconds": 18.99364141561091,
+  "stats": {
+    "calls": 1,
+    "max_depth": 0,
+    "pd_calls": 57,
+    "tie_edits": 43,
+    "case_I": 1
+  },
+  "vertices": [
+    2038,
+    2088,
+    2089
+  ],
+  "edges": [
+    [
+      2038,
+      2088,
+      1
+    ],
+    [
+      2088,
+      2089,
+      1
+    ]
+  ]
+}

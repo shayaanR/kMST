@@ -1,0 +1,15 @@
+{
+  "verified_cases": 196,
+  "graph_count": 17,
+  "checks": [
+    "input hashes",
+    "vertex cardinality",
+    "edge membership and integer costs",
+    "acyclicity via union-find",
+    "connectivity",
+    "total integer cost",
+    "independent authors optimum archive",
+    "ratio arithmetic",
+    "observed cost <= 2 OPT"
+  ]
+}

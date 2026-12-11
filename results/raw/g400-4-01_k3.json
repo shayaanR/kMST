@@ -1,0 +1,41 @@
+{
+  "category": "regular",
+  "graph": "g400-4-01",
+  "filename": "g400-4-01.g",
+  "n": 400,
+  "m": 800,
+  "k": 3,
+  "optimum": 8,
+  "graph_sha256": "219c0c976070207300c127b6ffeb95ea0462d81cfb2eb0f7b93aba17348d9a4f",
+  "optimum_source": "data/optima/g400-4-01.g.dat",
+  "optimum_source_sha256": "e3856a71527acb0f0ce80881dc58863e5990a75f8c21af87f05db712179ee3e6",
+  "code_sha256": "1132d8803f8d1a1a516564317221f720da81ca2a5b2c71f47aad236d652e03c9",
+  "status": "ok",
+  "cost": 8,
+  "ratio": 1.0,
+  "seconds": 0.8585232920013368,
+  "stats": {
+    "calls": 1,
+    "max_depth": 0,
+    "pd_calls": 42,
+    "tie_edits": 3,
+    "case_I": 1
+  },
+  "vertices": [
+    47,
+    70,
+    392
+  ],
+  "edges": [
+    [
+      47,
+      70,
+      4
+    ],
+    [
+      47,
+      392,
+      4
+    ]
+  ]
+}

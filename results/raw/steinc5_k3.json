@@ -1,0 +1,41 @@
+{
+  "category": "sparse",
+  "graph": "steinc5",
+  "filename": "steinc5.g",
+  "n": 500,
+  "m": 625,
+  "k": 3,
+  "optimum": 5,
+  "graph_sha256": "ec0ebcc6b8f0c2191ecb7c1d276ca6703f89f1329d973a9c6ceead091e5daf90",
+  "optimum_source": "data/optima/steinc5.g.dat",
+  "optimum_source_sha256": "6e78bf4cedcdde790789daaa3e300c9d6e3e37729f863311b1771bfd6ce52398",
+  "code_sha256": "1132d8803f8d1a1a516564317221f720da81ca2a5b2c71f47aad236d652e03c9",
+  "status": "ok",
+  "cost": 5,
+  "ratio": 1.0,
+  "seconds": 1.154483917169273,
+  "stats": {
+    "calls": 1,
+    "max_depth": 0,
+    "pd_calls": 51,
+    "tie_edits": 1,
+    "case_I": 1
+  },
+  "vertices": [
+    183,
+    309,
+    350
+  ],
+  "edges": [
+    [
+      183,
+      309,
+      1
+    ],
+    [
+      309,
+      350,
+      4
+    ]
+  ]
+}

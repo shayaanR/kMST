@@ -1,0 +1,41 @@
+{
+  "category": "dense",
+  "graph": "steind15",
+  "filename": "steind15.g",
+  "n": 1000,
+  "m": 5000,
+  "k": 3,
+  "optimum": 2,
+  "graph_sha256": "22cb788a54160b3e22e22e77d116a1c73c5b20b4a6b666d73326277b98ddddd2",
+  "optimum_source": "data/optima/steind15.g.dat",
+  "optimum_source_sha256": "ed340ee389f922c57686a758199cd480297cd1501097d90303ea6dc49e40dad3",
+  "code_sha256": "1132d8803f8d1a1a516564317221f720da81ca2a5b2c71f47aad236d652e03c9",
+  "status": "ok",
+  "cost": 2,
+  "ratio": 1.0,
+  "seconds": 7.10178408306092,
+  "stats": {
+    "calls": 1,
+    "max_depth": 0,
+    "pd_calls": 54,
+    "tie_edits": 29,
+    "case_I": 1
+  },
+  "vertices": [
+    448,
+    581,
+    888
+  ],
+  "edges": [
+    [
+      448,
+      581,
+      1
+    ],
+    [
+      581,
+      888,
+      1
+    ]
+  ]
+}

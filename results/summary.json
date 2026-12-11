@@ -1,0 +1,46 @@
+[
+  {
+    "category": "regular",
+    "graphs": 4,
+    "cases": 43,
+    "mean_ratio": 1.0054777658649143,
+    "median_ratio": 1.0002781899109792,
+    "max_ratio": 1.1666666666666667,
+    "optimal": 15,
+    "median_seconds": 1.960456124972552,
+    "max_seconds": 11.226300457958132
+  },
+  {
+    "category": "dense",
+    "graphs": 3,
+    "cases": 33,
+    "mean_ratio": 1.001727778950322,
+    "median_ratio": 1.0,
+    "max_ratio": 1.0169491525423728,
+    "optimal": 21,
+    "median_seconds": 5.039778292179108,
+    "max_seconds": 13.489337082952261
+  },
+  {
+    "category": "sparse",
+    "graphs": 2,
+    "cases": 22,
+    "mean_ratio": 1.0029190924345,
+    "median_ratio": 1.0,
+    "max_ratio": 1.0233160621761659,
+    "optimal": 13,
+    "median_seconds": 3.1355965205002576,
+    "max_seconds": 7.315431124996394
+  },
+  {
+    "category": "grid",
+    "graphs": 8,
+    "cases": 98,
+    "mean_ratio": 1.006807946451571,
+    "median_ratio": 1.0004718405840172,
+    "max_ratio": 1.125,
+    "optimal": 38,
+    "median_seconds": 0.8147755416575819,
+    "max_seconds": 71.84317037509754
+  }
+]

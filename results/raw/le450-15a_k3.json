@@ -1,0 +1,41 @@
+{
+  "category": "dense",
+  "graph": "le450-15a",
+  "filename": "le450_15a.g",
+  "n": 450,
+  "m": 8168,
+  "k": 3,
+  "optimum": 2,
+  "graph_sha256": "5a4862e2e0fd06c30f9dd93825d46f34987b6d3ef4b4b7286e07e2feda08f0c0",
+  "optimum_source": "data/optima/le450_15a.g.dat",
+  "optimum_source_sha256": "8238cecc1633668cd8f0a76de2934a2149e47e2788c6cdfffb4b03e8bbda0ab8",
+  "code_sha256": "1132d8803f8d1a1a516564317221f720da81ca2a5b2c71f47aad236d652e03c9",
+  "status": "ok",
+  "cost": 2,
+  "ratio": 1.0,
+  "seconds": 3.630183707922697,
+  "stats": {
+    "calls": 1,
+    "max_depth": 0,
+    "pd_calls": 51,
+    "tie_edits": 91,
+    "case_I": 1
+  },
+  "vertices": [
+    95,
+    179,
+    388
+  ],
+  "edges": [
+    [
+      95,
+      179,
+      1
+    ],
+    [
+      95,
+      388,
+      1
+    ]
+  ]
+}
